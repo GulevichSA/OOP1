@@ -1,0 +1,17 @@
+{
+  "name": "validation-system",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ts-node src/demo.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "class-validator": "^0.14.0",
+    "class-transformer": "^0.5.1",
+    "reflect-metadata": "^0.1.13"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
